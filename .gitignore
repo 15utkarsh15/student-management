@@ -1,0 +1,62 @@
+# Java/Maven
+*.class
+*.jar
+*.war
+*.ear
+target/
+.mvn/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+.flattened-pom.xml
+*.classpath
+*.project
+*.settings
+*.factorypath
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+*.iml
+*.iws
+*.ipr
+
+# Node
+node_modules/
+npm-debug.log
+yarn-error.log
+package-lock.json
+yarn.lock
+dist/
+build/
+
+# Environment & Secrets
+.env
+.env.local
+.env.*.local
+application.properties
+application-*.properties
+!application-example.properties
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Logs
+*.log
+logs/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Build outputs
+out/
+bin/
